@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sebastian — Character Page (Clone)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1 class="logo">Stardew Wiki — Clone</h1>
+      <nav class="topnav">
+        <a href="#">Home</a>
+        <a href="#">Characters</a>
+        <a href="#">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <!-- LEFT: Info card -->
+    <aside class="info-card">
+      <div class="portrait-wrap">
+        <!-- ganti path ini kalau nama file lo beda -->
+        <img src="images/Sebastian.png" alt="Portrait" class="portrait" />
+      </div>
+
+      <div class="info">
+        <h2 class="name">Sebastian</h2>
+        <ul class="meta">
+          <li><strong>Birthday:</strong> Winter 10</li>
+          <li><strong>Lives in:</strong> The Mountain</li>
+          <li><strong>Address:</strong> 24 Mountain Road</li>
+          <li><strong>Family:</strong> Robin (mother), Maru (half-sister)</li>
+          <li><strong>Marriage:</strong> Yes</li>
+        </ul>
+      </div>
+
+      <div class="box gifts">
+        <h3>Loved Gifts</h3>
+        <ul>
+          <li>Frog Egg</li>
+          <li>Obsidian</li>
+          <li>Pumpkin Soup</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- RIGHT: Main content -->
+    <section class="content">
+      <h2>Sebastian</h2>
+
+      <nav class="toc">
+        <strong>Contents</strong>
+        <ul>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#relationships">Relationships</a></li>
+          <li><a href="#gifts">Gifts</a></li>
+          <li><a href="#quotes">Quotes</a></li>
+          <li><a href="#trivia">Trivia</a></li>
+        </ul>
+      </nav>
+
+      <article id="schedule" class="section">
+  <h3>Schedule</h3>
+
+  <h4>Spring 15 (Bus Service Restored)</h4>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr>
+      <th>Time</th>
+      <th>Location</th>
+    </tr>
+    <tr>
+      <td>11:10 AM</td>
+      <td>Boards the bus to Calico Desert to attend the Desert Festival.</td>
+    </tr>
+    <tr>
+      <td>12:00 PM</td>
+      <td>Hangs out near the flamingo.</td>
+    </tr>
+    <tr>
+      <td>1:40 AM</td>
+      <td>Boards the bus back to the Valley.</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <h4>Desert Festival (As Vendor)</h4>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr>
+      <th>Time</th>
+      <th>Location</th>
+    </tr>
+    <tr>
+      <td>11:10 AM</td>
+      <td>Boards the bus to Calico Desert.</td>
+    </tr>
+    <tr>
+      <td>11:30 AM</td>
+      <td>Arrives at his booth.</td>
+    </tr>
+    <tr>
+      <td>12:00 AM</td>
+      <td>Leaves booth and takes the bus back to the Valley.</td>
+    </tr>
+  </table>
+</article>
+
+
+      <article id="gifts" class="section">
+  <h3>Gifts</h3>
+  <p>You can give Sebastian up to two gifts per week (plus one on his birthday), which will raise or lower his friendship with you. Gifts on his birthday 10 winter will have 8× effect and show a unique dialogue.</p>
+
+  <p>For loved, liked, or neutral gifts, Sebastian responds:</p>
+  <blockquote>“Oh, really? I wasn't expecting this. It looks great, though. Thank you.”</blockquote>
+
+  <p>For disliked or hated gifts, Sebastian responds:</p>
+  <blockquote>“Uhh... well, I appreciate the thought.”</blockquote>
+
+  <p>Love :</p>
+  <blockquote>“I really love this. How did you know?”</blockquote>
+  
+  <p>Frog Egg: </p>
+  <blockquote>  “Hey, that’s a frog egg! I’ll see if I can get it to hatch. Thanks!”</blockquote>
+  
+  <p>Obsidian: </p>
+  <blockquote>“Is that obsidian? This is exactly what I've been looking for... I'm gonna see if I can shape it into a dagger.”</blockquote>
+  
+  <p>Pumpkin Soup : </p>
+  <blockquote>	“You brought me soup? That's really nice of you.
+This one brings back a lot of memories...”</blockquote>
+  
+  <p>Sashimi :</p>
+  <blockquote> “Mmm... once you get used to eating raw fish, it becomes really addictive.”</blockquote>
+  
+  <p>Stardrop Tea :</p>
+  <blockquote>“Hey, thank you. I'll drink this when the sky gets dark.”</blockquote>
+  
+  <p>Egg Void : </p>
+  <blockquote>“Whoa... This egg speaks to me... I'll put it on my desk. Thanks!
+Hmm... I wonder, if I put this under my pillow, will it hatch? Hehe... only one way to find out.”</blockquote>
+</article>
+
+
+      <article id="quotes" class="section">
+        <h3>Quotes</h3>
+        <p>Beberapa kutipan terkenal dari karakter.</p>
+      </article>
+
+      <article id="trivia" class="section">
+        <h3>Trivia</h3>
+        <p>Despite hating Beer, he will give it to you on Winter 28th to celebrate the new year if married.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>Clone contoh untuk latihan — bukan halaman resmi.</small>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll untuk TOC (benerin experience)
+    document.querySelectorAll('.toc a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
